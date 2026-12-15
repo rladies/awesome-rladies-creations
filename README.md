@@ -81,6 +81,7 @@ aggregated file is written to `data/website/awesome_content.json`.
   by L. Paloma Rojas-Saunero
 - [Pao Corrales](https://paocorrales.github.io/) by Pao Corrales
 - [Piping Hot Data](https://www.pipinghotdata.com) by Shannon Pileggi
+- [R-Ladies Eskişehir](http://rladieseskisehir.org) by Betül Kan-Kılınç
 - [R-Ladies Gaborone](https://r-ladiesgaborone2021.quarto.pub) by
   R-Ladies Gabarone
 - [R-Ladies Melbourne Blog](https://r-ladiesmelbourne.github.io/) by
@@ -524,6 +525,7 @@ The aggregated file is written to `data/website/awesome_packages.json`.
 - [lovedial](https://github.com/statsrhian/lovedial) by Rhian Davies
 - [lsr](https://github.com/djnavarro/lsr) by Danielle Navarro
 - [lvm4net](http://github.com/igollini/lvm4net) by Isabella Gollini
+- [ltsbase]([http://rladieseskisehir.org/](https://github.com/bkanx/ltsbase) by Betül Kan-Kılınç, Ozlem Alpu
 - [mapycusmaximus](https://github.com/Alex-Nguyen-VN/mapycusmaximus) by
   Alex Nguyen, Dianne Cook, Michael Lydeamore
 - [meetupr](https://github.com/rladies/meetupr) by Athanasia Mo
@@ -790,6 +792,7 @@ The aggregated file is written to `data/website/awesome_packages.json`.
   Isabelle Rudolf, Dieter Menne, Marvelapp, Vladimir Kharlampidi
 - [shinymodels](https://github.com/tidymodels/shinymodels) by Max Kuhn,
   Shisham Adhikari, Julia Silge, Simon Couch, Posit Software, PBC
+- [shoppingwords](https://github.com/bkanx/shoppingwords) by Betül Kan Kılınç, Mine Çetinkaya-Rundel
 - [siga](https://github.com/AgRoMeteorologiaINTA/siga) by Yanina Bellini
   Saibene, Elio Campitelli, Paola Corrales, Natalia Gattinoni, INTA
 - [simex](https://github.com/wolfganglederer/simex) by Wolfgang Lederer,
