@@ -1,0 +1,19 @@
+{
+  "title": "R-Ladies EskişehiR",
+  "type": "youtube",
+  "url": "https://www.youtube.com/@r-ladieseskisehir1089/featured",
+  "language": "tr",
+  "authors": [
+    {
+      "name": "Betül Kan-Kılınç",
+      "social_media": [
+        {
+          "github": "bkanx"
+        }
+      ]
+    }
+  ],
+  "description": "R-Ladies Eskişehir, Ekim 2019 tarihinde kurulmuş ve Eskişehir'de R kullanan kadınları bir araya getiren topluluktur. Kanalda R eğitimleri, webinarlar ve çeşitli paketlerin Türkçe açıklamalı kayıtları yer almaktadır. Etkinlik duyuruları için topluluk kanallarını takip edebilir, konuşmacı olmak için eskisehir@rladies.org adresi üzerinden iletişime geçebilirsiniz.",
+  "photo_url": "https://yt3.googleusercontent.com/ytc/AIdro_lddzbyOAouoN7WRn-C_3Qufr04srnoOmG3J5FzaeQfyg=s900-c-k-c0x00ffffff-no-rj",
+  "rss_feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCAzHeCFKu0uoRIFHRoLgoBA"
+}
