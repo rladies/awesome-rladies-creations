@@ -638,6 +638,9 @@ The aggregated file is written to `data/website/awesome_packages.json`.
   Bo Markussen
 - [phoenics](https://forge.inrae.fr/panoramics/phoenics/-) by Camille
   Guilmineau, Remi Servien, Nathalie Vialaneix
+- [phylocomr](https://github.com/ropensci/phylocomr) by Jeroen Ooms,
+  Scott Chamberlain, Cam Webb, David Ackerly, Steven Kembel, Luna Luisa
+  Sanchez Reyes
 - [phyloseq](https://github.com/joey711/phyloseq) by Paul J. McMurdie,
   Susan Holmes, Gregory Jordan, Scott Chamberlain
 - [pins](https://github.com/rstudio/pins-r) by Julia Silge, Hadley
