@@ -1,0 +1,35 @@
+{
+  "name": "shoppingwords",
+  "title": "Text Processing Tools for Turkish E-Commerce Data",
+  "description": "Provides several datasets useful for processing and analysis of text in Turkish from an online shopping platform.",
+  "repo_url": "https://github.com/bkanx/shoppingwords",
+  "pkdown_url": "https://bkanx.github.io/shoppingwords/",
+  "bug_reports_url": null,
+  "logo_url": null,
+  "last_updated": "2025-07-22",
+  "authors": [
+    {
+      "name": "Betul Kan-Kilinc",
+      "roles": [
+        "aut",
+        "cre"
+      ],
+      "orcid": "0000-0002-3746-2327",
+      "email": "bkan@eskisehir.edu.tr"
+    },
+    {
+      "name": "Mine Çetinkaya-Rundel",
+      "roles": [
+        "ctb"
+      ],
+      "orcid": "0000-0001-6452-2420"
+    },
+    {
+      "name": "Colin Rundel",
+      "roles": [
+        "ctb"
+      ],
+      "orcid": "0000-0002-6058-8251"
+    }
+  ]
+}
