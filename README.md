@@ -525,7 +525,7 @@ The aggregated file is written to `data/website/awesome_packages.json`.
 - [lovedial](https://github.com/statsrhian/lovedial) by Rhian Davies
 - [lsr](https://github.com/djnavarro/lsr) by Danielle Navarro
 - [lvm4net](http://github.com/igollini/lvm4net) by Isabella Gollini
-- [ltsbase]([http://rladieseskisehir.org/](https://github.com/bkanx/ltsbase) by Betül Kan-Kılınç, Ozlem Alpu
+- [ltsbase](https://github.com/bkanx/ltsbase) by Betül Kan-Kılınç, Ozlem Alpu
 - [mapycusmaximus](https://github.com/Alex-Nguyen-VN/mapycusmaximus) by
   Alex Nguyen, Dianne Cook, Michael Lydeamore
 - [meetupr](https://github.com/rladies/meetupr) by Athanasia Mo
